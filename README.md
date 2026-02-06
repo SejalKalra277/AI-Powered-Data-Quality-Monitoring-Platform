@@ -37,23 +37,35 @@ This project demonstrates how raw data can be transformed into production-ready 
 ---
 
 ## 🏗️ Architecture Overview
-CSV Upload
+ CSV Upload
+
    ↓
+   
 Streamlit App
+
    ↓
+   
 Papermill (executes Jupyter Notebook)
+
    ↓
+   
 Data Quality Pipeline + LLM Summary
+
    ↓
+   
 Processed Outputs
+
    ↓
+   
 Interactive Dashboard
+
 
 
 ## ▶️ Run locally
 
-pip install -r requirements.txt
-streamlit run app.py
+-pip install -r requirements.txt
+
+-streamlit run app.py
 
 ## To enable AI-generated summaries, set an OpenAI API key:
 export OPENAI_API_KEY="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"
