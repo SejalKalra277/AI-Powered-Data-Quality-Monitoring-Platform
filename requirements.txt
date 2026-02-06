@@ -1,0 +1,9 @@
+pandas
+streamlit
+papermill
+openai
+notebook
+ipykernel
+jupyter
+
+
